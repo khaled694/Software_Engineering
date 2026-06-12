@@ -1,0 +1,12 @@
+LAB PHASE - CLASS DIAGRAM
+
+Description:
+This class diagram represents the structural design of the lab system, including classes and their relationships.
+
+Key Elements:
+- Classes with attributes and methods
+- Associations between classes
+- Inheritance relationships (if applicable)
+
+Purpose:
+To illustrate how the system components are structured and interact at a static level during the lab phase.

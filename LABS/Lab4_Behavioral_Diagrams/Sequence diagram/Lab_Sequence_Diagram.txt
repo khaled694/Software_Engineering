@@ -1,0 +1,13 @@
+LAB PHASE - SEQUENCE DIAGRAM
+
+Description:
+This sequence diagram illustrates interactions between objects over time in the lab scenario.
+
+Key Elements:
+- Participants (objects/actors)
+- Lifelines
+- Messages exchanged
+- Activation bars
+
+Purpose:
+To show the order and flow of communication between system components.

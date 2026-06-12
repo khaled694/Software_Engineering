@@ -1,0 +1,13 @@
+LAB PHASE - STATE DIAGRAM
+
+Description:
+This state diagram represents different states of the system during the lab phase and how transitions occur.
+
+Key Elements:
+- States
+- Transitions
+- Events triggering changes
+- Initial and final states
+
+Purpose:
+To model system behavior and lifecycle changes.

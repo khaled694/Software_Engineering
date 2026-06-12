@@ -1,0 +1,13 @@
+LAB PHASE - ACTIVITY DIAGRAM
+
+Description:
+This activity diagram represents the workflow of the lab system. It shows the sequence of actions, decision points, and control flow from start to finish.
+
+Key Elements:
+- Start and end nodes
+- Actions representing tasks
+- Decision nodes for branching logic
+- Flow arrows showing execution order
+
+Purpose:
+To visualize how processes are executed step-by-step in the lab implementation.
